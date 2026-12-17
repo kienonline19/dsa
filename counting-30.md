@@ -1217,15 +1217,22 @@ print(" ".join("".join(random.choice("abcd") for _ in range(4)) for _ in range(n
 ```python
 import random
 random.seed(121)
+
 A = list('a' * 50 + 'b' * 50)
 B = list('a' * 51 + 'b' * 49)
-print(50000)
+
 out = []
 for i in range(50000):
     w = (A if i % 3 else B)[:]
     random.shuffle(w)
     out.append(''.join(w))
-print(*out)
+
+with open('input.txt', 'w') as f:
+    f.write('50000\n')
+    f.write(' '.join(out) + '\n')
+
+from google.colab import files
+files.download('input.txt')
 ```
 
 **Output test 15**: 3 dòng, 5 050 002 ký tự; `md5sum output.txt` phải cho `78d272a8b4c756de582e8bae01dd5932`.
