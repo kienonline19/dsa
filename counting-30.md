@@ -1587,7 +1587,7 @@ Phép 1 cho phép sắp xếp tùy ý → chỉ cần quan tâm **số lần** m
 | Cặp | Tập chữ cái | Số lần (đã sắp xếp) | Kết quả |
 |---|---|---|---|
 | abc / bca | {a,b,c} = {a,b,c} | [1,1,1] = [1,1,1] | `CO` |
-| cabbba / abbccc | {a,b,c} = {a,b,c} | a1 b3 c2 → [1,2,3]; a1 b2 c3 → [1,2,3] | `CO` |
+| cabbba / abbccc | {a,b,c} = {a,b,c} | a2 b3 c1 → [1,2,3]; a1 b2 c3 → [1,2,3] | `CO` |
 | aab / bbc | {a,b} ≠ {b,c} | [1,2] = [1,2] | `KHONG` |
 
 Cặp thứ 3 cho thấy điều kiện (2) thôi chưa đủ: không có phép nào tạo ra chữ `c` từ chuỗi chỉ có `a`, `b`.
